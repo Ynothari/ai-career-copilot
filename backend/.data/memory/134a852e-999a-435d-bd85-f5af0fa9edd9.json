@@ -1,0 +1,271 @@
+{
+  "items": [
+    {
+      "created_at_iso": "2026-03-19T06:57:55.249112+00:00",
+      "target_role": null,
+      "result": {
+        "profile": {
+          "skills": [
+            "Python",
+            "Machine Learning",
+            "NLP",
+            "LLMs",
+            "LangChain",
+            "RAG",
+            "Docker",
+            "AWS"
+          ],
+          "education": [
+            "B.Tech Artificial Intelligence and Data Science"
+          ],
+          "experience_level": "Intern",
+          "target_role": "AI Engineer"
+        },
+        "roles": [
+          {
+            "title": "AI Engineer",
+            "seniority": "Intern",
+            "fit_reason": "The candidate has hands-on experience with Machine Learning and LLMs, which are core to the AI Engineer role.",
+            "confidence": 0.0,
+            "match_score": 18,
+            "match_percent": 0.2273,
+            "score_explanation": "Auto-generated explanation based on skill matching"
+          },
+          {
+            "title": "NLP Engineer",
+            "seniority": "Intern",
+            "fit_reason": "The candidate has relevant skills in NLP and experience with RAG systems, making them a suitable fit for this role.",
+            "confidence": 0.0,
+            "match_score": 29,
+            "match_percent": 0.375,
+            "score_explanation": "Auto-generated explanation based on skill matching"
+          },
+          {
+            "title": "Generative AI Engineer",
+            "seniority": "Intern",
+            "fit_reason": "Experience with LangChain and LLMs aligns well with the requirements for a Generative AI Engineer.",
+            "confidence": 0.0,
+            "match_score": 17,
+            "match_percent": 0.25,
+            "score_explanation": "Auto-generated explanation based on skill matching"
+          },
+          {
+            "title": "ML Engineer",
+            "seniority": "Intern",
+            "fit_reason": "The candidate's background in Machine Learning and AWS usage is relevant for an ML Engineer role.",
+            "confidence": 0.0,
+            "match_score": 18,
+            "match_percent": 0.2105,
+            "score_explanation": "Auto-generated explanation based on skill matching"
+          },
+          {
+            "title": "Backend Engineer",
+            "seniority": "Intern",
+            "fit_reason": "The candidate has experience with Docker and Python, which are essential for backend development.",
+            "confidence": 0.0,
+            "match_score": 20,
+            "match_percent": 0.3333,
+            "score_explanation": "Auto-generated explanation based on skill matching"
+          }
+        ],
+        "gaps": [
+          {
+            "role": "AI Engineer",
+            "missing_skills": [
+              "CI/CD",
+              "Deep Learning",
+              "Experiment Tracking",
+              "FastAPI",
+              "GCP",
+              "Git",
+              "Kubernetes",
+              "LLM Evaluation",
+              "LLM Fine-tuning",
+              "MLOps",
+              "MLflow",
+              "PyTorch",
+              "Ray",
+              "TensorFlow",
+              "Transformers",
+              "Vector Databases",
+              "Weights & Biases"
+            ],
+            "suggested_learning": [
+              "Learn CI/CD practices",
+              "Explore Deep Learning frameworks like TensorFlow and PyTorch",
+              "Understand MLOps principles and tools",
+              "Get familiar with FastAPI for building APIs",
+              "Study Git for version control"
+            ],
+            "matched_skills": [
+              "Docker",
+              "Machine Learning",
+              "NLP",
+              "Python",
+              "RAG"
+            ]
+          },
+          {
+            "role": "NLP Engineer",
+            "missing_skills": [
+              "Evaluation Metrics",
+              "Hugging Face",
+              "Tokenization",
+              "Transformers",
+              "spaCy"
+            ],
+            "suggested_learning": [
+              "Learn about Evaluation Metrics for NLP models",
+              "Get hands-on with Hugging Face libraries",
+              "Understand Tokenization techniques",
+              "Study Transformers architecture",
+              "Explore spaCy for NLP tasks"
+            ],
+            "matched_skills": [
+              "NLP",
+              "Python",
+              "RAG"
+            ]
+          },
+          {
+            "role": "Generative AI Engineer",
+            "missing_skills": [
+              "API Design",
+              "FastAPI",
+              "LLM Orchestration",
+              "LlamaIndex",
+              "Prompt Engineering",
+              "Vector Databases"
+            ],
+            "suggested_learning": [
+              "Learn API Design principles",
+              "Get familiar with FastAPI for building applications",
+              "Study LLM orchestration techniques",
+              "Explore LlamaIndex for managing LLMs",
+              "Understand Prompt Engineering for better model outputs"
+            ],
+            "matched_skills": [
+              "LangChain",
+              "Python"
+            ]
+          },
+          {
+            "role": "ML Engineer",
+            "missing_skills": [
+              "Airflow",
+              "CI/CD",
+              "FastAPI",
+              "Feature Engineering",
+              "Feature Store",
+              "Kubernetes",
+              "MLOps",
+              "Model Deployment",
+              "Model Serving",
+              "Monitoring",
+              "Prometheus",
+              "REST APIs",
+              "Redis",
+              "Scikit-learn",
+              "gRPC"
+            ],
+            "suggested_learning": [
+              "Learn about Airflow for workflow management",
+              "Understand CI/CD for ML projects",
+              "Get familiar with Kubernetes for container orchestration",
+              "Study MLOps practices",
+              "Explore Model Deployment techniques"
+            ],
+            "matched_skills": [
+              "AWS",
+              "Docker",
+              "Machine Learning",
+              "Python"
+            ]
+          },
+          {
+            "role": "Backend Engineer",
+            "missing_skills": [
+              "API Design",
+              "FastAPI",
+              "SQL",
+              "Testing"
+            ],
+            "suggested_learning": [
+              "Learn API Design principles",
+              "Get familiar with FastAPI for backend development",
+              "Understand SQL for database management",
+              "Study Testing methodologies"
+            ],
+            "matched_skills": [
+              "Docker",
+              "Python"
+            ]
+          }
+        ],
+        "roadmap": [
+          {
+            "days": "0-30",
+            "goals": [
+              "Enhance understanding of core AI concepts",
+              "Start learning CI/CD and MLOps"
+            ],
+            "projects": [
+              "Build a simple API using FastAPI",
+              "Create a small ML project using Docker"
+            ],
+            "tools": [
+              "FastAPI",
+              "Docker",
+              "Git"
+            ]
+          },
+          {
+            "days": "31-60",
+            "goals": [
+              "Deepen knowledge in NLP and LLMs",
+              "Learn about evaluation metrics and model deployment"
+            ],
+            "projects": [
+              "Implement a small NLP project using Hugging Face",
+              "Deploy a model using AWS"
+            ],
+            "tools": [
+              "Hugging Face",
+              "AWS",
+              "MLflow"
+            ]
+          },
+          {
+            "days": "61-90",
+            "goals": [
+              "Master advanced AI techniques and tools",
+              "Prepare for job applications"
+            ],
+            "projects": [
+              "Contribute to an open-source AI project",
+              "Build a portfolio website showcasing projects"
+            ],
+            "tools": [
+              "GitHub",
+              "Portfolio website builders"
+            ]
+          }
+        ],
+        "suggestions": [
+          "Build a portfolio showcasing your projects, especially the Legal AI Assistant.",
+          "Enhance your LinkedIn profile with detailed project descriptions.",
+          "Prepare for interviews by practicing common AI and ML questions."
+        ],
+        "resume_impact_lines": [
+          "Developed a Legal AI Assistant using fine-tuned LLMs and RAG, improving legal research efficiency.",
+          "Created an AI Career Copilot that analyzes resumes and suggests career paths, demonstrating practical AI application.",
+          "Gained hands-on experience in Machine Learning and NLP through internship projects."
+        ],
+        "evaluation": {
+          "scoring_version": "weighted_v1",
+          "deterministic": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "version": "2026-03-18",
+  "source_note": "Synthetic but realistic AI/ML job descriptions for scoring and gap analysis. Replace/augment with your own curated data.",
+  "jobs": [
+    {
+      "id": "jd_ai_engineer_01",
+      "role": "AI Engineer",
+      "company": "ExampleCo",
+      "location": "Remote",
+      "requirements": [
+        "Python",
+        "Machine Learning",
+        "Deep Learning",
+        "NLP",
+        "TensorFlow",
+        "PyTorch",
+        "FastAPI",
+        "Docker",
+        "Vector Databases",
+        "LLM Evaluation"
+      ],
+      "nice_to_have": ["GCP", "Kubernetes", "RAG", "MLOps", "MLflow"]
+    },
+    {
+      "id": "jd_ai_engineer_02",
+      "role": "AI Engineer",
+      "company": "ModelLab",
+      "location": "Hybrid",
+      "requirements": [
+        "Python",
+        "PyTorch",
+        "Transformers",
+        "LLM Fine-tuning",
+        "Experiment Tracking",
+        "Git",
+        "CI/CD"
+      ],
+      "nice_to_have": ["Weights & Biases", "MLflow", "Ray", "Kubernetes"]
+    },
+    {
+      "id": "jd_ml_engineer_01",
+      "role": "ML Engineer",
+      "company": "MLOpsHub",
+      "location": "Remote",
+      "requirements": [
+        "Python",
+        "Machine Learning",
+        "MLOps",
+        "Model Deployment",
+        "Docker",
+        "CI/CD",
+        "Monitoring"
+      ],
+      "nice_to_have": ["Kubernetes", "Airflow", "Feature Store", "AWS"]
+    },
+    {
+      "id": "jd_ml_engineer_02",
+      "role": "ML Engineer",
+      "company": "InsightAI",
+      "location": "Onsite",
+      "requirements": [
+        "Python",
+        "Scikit-learn",
+        "Feature Engineering",
+        "Model Serving",
+        "REST APIs"
+      ],
+      "nice_to_have": ["FastAPI", "gRPC", "Redis", "Prometheus"]
+    },
+    {
+      "id": "jd_data_scientist_01",
+      "role": "Data Scientist",
+      "company": "DataWorks",
+      "location": "Hybrid",
+      "requirements": [
+        "Python",
+        "Statistics",
+        "SQL",
+        "Machine Learning",
+        "A/B Testing",
+        "Data Visualization"
+      ],
+      "nice_to_have": ["Spark", "Airflow", "Feature Engineering", "Time Series"]
+    },
+    {
+      "id": "jd_data_scientist_02",
+      "role": "Data Scientist",
+      "company": "InsightLabs",
+      "location": "Remote",
+      "requirements": [
+        "Python",
+        "R",
+        "Bayesian Modeling",
+        "Causal Inference",
+        "Dashboarding"
+      ],
+      "nice_to_have": ["Shiny", "Streamlit", "Tableau"]
+    },
+    {
+      "id": "jd_data_analyst_01",
+      "role": "Data Analyst",
+      "company": "MarketPulse",
+      "location": "Onsite",
+      "requirements": [
+        "SQL",
+        "Excel",
+        "Data Visualization",
+        "Dashboards",
+        "Business Requirements"
+      ],
+      "nice_to_have": ["Power BI", "Tableau", "Python"]
+    },
+    {
+      "id": "jd_data_analyst_02",
+      "role": "Data Analyst",
+      "company": "GrowthAnalytics",
+      "location": "Remote",
+      "requirements": [
+        "SQL",
+        "Excel",
+        "A/B Testing",
+        "KPI Definition"
+      ],
+      "nice_to_have": ["Looker", "Amplitude", "Python"]
+    },
+    {
+      "id": "jd_ml_researcher_01",
+      "role": "ML Researcher",
+      "company": "ResearchAI",
+      "location": "Remote",
+      "requirements": [
+        "Python",
+        "Deep Learning",
+        "Paper Implementation",
+        "Experimentation",
+        "PyTorch"
+      ],
+      "nice_to_have": ["Transformers", "Diffusion Models", "Reinforcement Learning"]
+    },
+    {
+      "id": "jd_nlp_engineer_01",
+      "role": "NLP Engineer",
+      "company": "LangTech",
+      "location": "Hybrid",
+      "requirements": [
+        "Python",
+        "NLP",
+        "Transformers",
+        "Tokenization",
+        "Evaluation Metrics"
+      ],
+      "nice_to_have": ["spaCy", "Hugging Face", "RAG"]
+    },
+    {
+      "id": "jd_genai_engineer_01",
+      "role": "Generative AI Engineer",
+      "company": "GenStudio",
+      "location": "Remote",
+      "requirements": [
+        "Python",
+        "Prompt Engineering",
+        "LLM Orchestration",
+        "API Design",
+        "FastAPI"
+      ],
+      "nice_to_have": ["LangChain", "LlamaIndex", "Vector Databases"]
+    },
+    {
+      "id": "jd_mlops_engineer_01",
+      "role": "MLOps Engineer",
+      "company": "OpsAI",
+      "location": "Remote",
+      "requirements": [
+        "MLOps",
+        "CI/CD",
+        "Docker",
+        "Kubernetes",
+        "Monitoring",
+        "Logging"
+      ],
+      "nice_to_have": ["MLflow", "Kubeflow", "Airflow"]
+    }
+  ]
+}
+

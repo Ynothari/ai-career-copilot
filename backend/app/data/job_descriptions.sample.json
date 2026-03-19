@@ -1,0 +1,50 @@
+{
+  "version": "2026-03-18",
+  "source_note": "Sample dataset (replace with your own curated JDs).",
+  "jobs": [
+    {
+      "id": "jd_ai_engineer_01",
+      "role": "AI Engineer",
+      "company": "ExampleCo",
+      "location": "Remote",
+      "requirements": [
+        "Python",
+        "Machine Learning",
+        "Deep Learning",
+        "NLP",
+        "TensorFlow",
+        "PyTorch",
+        "FastAPI",
+        "Docker",
+        "Vector Databases",
+        "LLM Evaluation"
+      ],
+      "nice_to_have": ["GCP", "Kubernetes", "RAG", "MLOps", "MLflow"]
+    },
+    {
+      "id": "jd_data_scientist_01",
+      "role": "Data Scientist",
+      "company": "DataWorks",
+      "location": "Hybrid",
+      "requirements": ["Python", "Statistics", "SQL", "Machine Learning", "A/B Testing", "Data Visualization"],
+      "nice_to_have": ["Spark", "Airflow", "Feature Engineering", "Time Series"]
+    },
+    {
+      "id": "jd_frontend_dev_01",
+      "role": "Frontend Developer",
+      "company": "WebStudio",
+      "location": "Onsite",
+      "requirements": ["HTML", "CSS", "JavaScript", "React", "TypeScript", "REST APIs", "Testing"],
+      "nice_to_have": ["Next.js", "Tailwind CSS", "Playwright"]
+    },
+    {
+      "id": "jd_backend_engineer_01",
+      "role": "Backend Engineer",
+      "company": "CloudStack",
+      "location": "Remote",
+      "requirements": ["Python", "FastAPI", "SQL", "API Design", "Docker", "CI/CD", "Testing"],
+      "nice_to_have": ["PostgreSQL", "Redis", "Kubernetes", "Observability"]
+    }
+  ]
+}
+

@@ -1,0 +1,563 @@
+{
+  "items": [
+    {
+      "created_at_iso": "2026-03-19T06:42:29.970165+00:00",
+      "target_role": null,
+      "result": {
+        "profile": {
+          "skills": [
+            "CSS",
+            "Docker",
+            "Git",
+            "HTML",
+            "LangChain",
+            "Machine Learning",
+            "PyTorch",
+            "Python",
+            "RAG",
+            "Scikit-learn",
+            "TensorFlow",
+            "Testing"
+          ],
+          "education": [
+            "B. Tech – Artificial Intelligence And Data Science, S.A. Engineering College, Chennai, Tamil Nadu"
+          ],
+          "experience_level": "Intern",
+          "target_role": null
+        },
+        "roles": [
+          {
+            "title": "AI Engineer",
+            "seniority": "Intern",
+            "fit_reason": "The candidate has a solid foundation in machine learning and relevant frameworks, making them suitable for AI Engineer roles.",
+            "confidence": 0.0,
+            "match_score": 26,
+            "match_percent": 0.3182,
+            "score_explanation": "Auto-generated explanation based on skill matching"
+          },
+          {
+            "title": "Backend Engineer",
+            "seniority": "Intern",
+            "fit_reason": "Experience with Python and Docker aligns well with backend development, particularly in building APIs.",
+            "confidence": 0.0,
+            "match_score": 30,
+            "match_percent": 0.5,
+            "score_explanation": "Auto-generated explanation based on skill matching"
+          },
+          {
+            "title": "Generative AI Engineer",
+            "seniority": "Intern",
+            "fit_reason": "Experience with LangChain and Python indicates potential for roles focused on generative AI applications.",
+            "confidence": 0.0,
+            "match_score": 17,
+            "match_percent": 0.25,
+            "score_explanation": "Auto-generated explanation based on skill matching"
+          },
+          {
+            "title": "ML Engineer",
+            "seniority": "Intern",
+            "fit_reason": "The candidate's experience with machine learning frameworks and model building makes them a good fit for ML Engineer roles.",
+            "confidence": 0.0,
+            "match_score": 22,
+            "match_percent": 0.2105,
+            "score_explanation": "Auto-generated explanation based on skill matching"
+          },
+          {
+            "title": "NLP Engineer",
+            "seniority": "Intern",
+            "fit_reason": "Experience with RAG and Python suggests potential for roles in natural language processing.",
+            "confidence": 0.0,
+            "match_score": 17,
+            "match_percent": 0.25,
+            "score_explanation": "Auto-generated explanation based on skill matching"
+          }
+        ],
+        "gaps": [
+          {
+            "role": "AI Engineer",
+            "missing_skills": [
+              "CI/CD",
+              "Deep Learning",
+              "Experiment Tracking",
+              "FastAPI",
+              "GCP",
+              "Kubernetes",
+              "LLM Evaluation",
+              "LLM Fine-tuning",
+              "MLOps",
+              "MLflow",
+              "NLP",
+              "Ray",
+              "Transformers",
+              "Vector Databases",
+              "Weights & Biases"
+            ],
+            "suggested_learning": [
+              "Deep Learning fundamentals",
+              "MLOps practices",
+              "FastAPI for building APIs",
+              "Transformers for NLP tasks"
+            ],
+            "matched_skills": [
+              "Docker",
+              "Git",
+              "Machine Learning",
+              "PyTorch",
+              "Python",
+              "RAG",
+              "TensorFlow"
+            ]
+          },
+          {
+            "role": "Backend Engineer",
+            "missing_skills": [
+              "API Design",
+              "FastAPI",
+              "SQL"
+            ],
+            "suggested_learning": [
+              "API Design principles",
+              "FastAPI framework",
+              "SQL for database management"
+            ],
+            "matched_skills": [
+              "Docker",
+              "Python",
+              "Testing"
+            ]
+          },
+          {
+            "role": "Generative AI Engineer",
+            "missing_skills": [
+              "API Design",
+              "FastAPI",
+              "LLM Orchestration",
+              "LlamaIndex",
+              "Prompt Engineering",
+              "Vector Databases"
+            ],
+            "suggested_learning": [
+              "Prompt Engineering techniques",
+              "LLM orchestration methods",
+              "Vector Database usage"
+            ],
+            "matched_skills": [
+              "LangChain",
+              "Python"
+            ]
+          },
+          {
+            "role": "ML Engineer",
+            "missing_skills": [
+              "AWS",
+              "Airflow",
+              "CI/CD",
+              "FastAPI",
+              "Feature Engineering",
+              "Feature Store",
+              "Kubernetes",
+              "MLOps",
+              "Model Deployment",
+              "Model Serving",
+              "Monitoring",
+              "Prometheus",
+              "REST APIs",
+              "Redis",
+              "gRPC"
+            ],
+            "suggested_learning": [
+              "AWS for cloud deployment",
+              "Airflow for workflow management",
+              "MLOps best practices"
+            ],
+            "matched_skills": [
+              "Docker",
+              "Machine Learning",
+              "Python",
+              "Scikit-learn"
+            ]
+          },
+          {
+            "role": "NLP Engineer",
+            "missing_skills": [
+              "Evaluation Metrics",
+              "Hugging Face",
+              "NLP",
+              "Tokenization",
+              "Transformers",
+              "spaCy"
+            ],
+            "suggested_learning": [
+              "Hugging Face library for NLP",
+              "Tokenization techniques",
+              "spaCy for NLP tasks"
+            ],
+            "matched_skills": [
+              "Python",
+              "RAG"
+            ]
+          }
+        ],
+        "roadmap": [
+          {
+            "days": "0-30",
+            "goals": [
+              "Enhance foundational knowledge in machine learning and AI frameworks.",
+              "Start building a portfolio with small projects."
+            ],
+            "projects": [
+              "Create a simple API using FastAPI.",
+              "Develop a small machine learning model using Scikit-learn."
+            ],
+            "tools": [
+              "FastAPI",
+              "Scikit-learn",
+              "GitHub"
+            ]
+          },
+          {
+            "days": "31-60",
+            "goals": [
+              "Deepen understanding of cloud services and MLOps.",
+              "Work on collaborative projects to gain team experience."
+            ],
+            "projects": [
+              "Deploy a machine learning model on AWS.",
+              "Contribute to an open-source project related to AI."
+            ],
+            "tools": [
+              "AWS",
+              "Docker",
+              "Git"
+            ]
+          },
+          {
+            "days": "61-90",
+            "goals": [
+              "Focus on advanced topics like NLP and deep learning.",
+              "Prepare for interviews by practicing coding challenges."
+            ],
+            "projects": [
+              "Build an NLP application using Hugging Face.",
+              "Create a deep learning model for a specific task."
+            ],
+            "tools": [
+              "Hugging Face",
+              "TensorFlow",
+              "Keras"
+            ]
+          }
+        ],
+        "suggestions": [
+          "Build a portfolio showcasing your projects and contributions.",
+          "Optimize your LinkedIn profile with relevant skills and projects.",
+          "Prepare for technical interviews by practicing coding problems and system design."
+        ],
+        "resume_impact_lines": [
+          "Developed an ML-driven Course Recommendation Engine, boosting quarterly revenue by 20%.",
+          "Implemented machine learning features in a finance app, improving user engagement by 30%.",
+          "Created a deepfake detection system, enhancing accuracy by 22% through advanced model building."
+        ],
+        "evaluation": {
+          "scoring_version": "weighted_v1",
+          "deterministic": true
+        }
+      }
+    },
+    {
+      "created_at_iso": "2026-03-19T06:47:02.348101+00:00",
+      "target_role": null,
+      "result": {
+        "profile": {
+          "skills": [
+            "Python",
+            "Machine Learning",
+            "NLP",
+            "LLMs",
+            "LangChain",
+            "RAG",
+            "Docker",
+            "AWS"
+          ],
+          "education": [
+            "B.Tech Artificial Intelligence and Data Science"
+          ],
+          "experience_level": "Intern",
+          "target_role": null
+        },
+        "roles": [
+          {
+            "title": "AI Engineer",
+            "seniority": "Intern",
+            "fit_reason": "The candidate has hands-on experience in Machine Learning and LLMs, which are core to the AI Engineer role.",
+            "confidence": 0.0,
+            "match_score": 18,
+            "match_percent": 0.2273,
+            "score_explanation": "Auto-generated explanation based on skill matching"
+          },
+          {
+            "title": "NLP Engineer",
+            "seniority": "Intern",
+            "fit_reason": "The candidate has experience with NLP and RAG, which aligns well with the requirements of an NLP Engineer.",
+            "confidence": 0.0,
+            "match_score": 29,
+            "match_percent": 0.375,
+            "score_explanation": "Auto-generated explanation based on skill matching"
+          },
+          {
+            "title": "Generative AI Engineer",
+            "seniority": "Intern",
+            "fit_reason": "Experience with LangChain and LLMs makes the candidate a good fit for roles focusing on generative AI.",
+            "confidence": 0.0,
+            "match_score": 17,
+            "match_percent": 0.25,
+            "score_explanation": "Auto-generated explanation based on skill matching"
+          },
+          {
+            "title": "ML Engineer",
+            "seniority": "Intern",
+            "fit_reason": "The candidate's background in Machine Learning and AWS aligns with the foundational skills needed for an ML Engineer.",
+            "confidence": 0.0,
+            "match_score": 18,
+            "match_percent": 0.2105,
+            "score_explanation": "Auto-generated explanation based on skill matching"
+          },
+          {
+            "title": "Data Scientist",
+            "seniority": "Intern",
+            "fit_reason": "The candidate has experience in Machine Learning and Python, which are essential for Data Scientist roles.",
+            "confidence": 0.0,
+            "match_score": 18,
+            "match_percent": 0.1765,
+            "score_explanation": "Auto-generated explanation based on skill matching"
+          }
+        ],
+        "gaps": [
+          {
+            "role": "AI Engineer",
+            "missing_skills": [
+              "CI/CD",
+              "Deep Learning",
+              "Experiment Tracking",
+              "FastAPI",
+              "GCP",
+              "Git",
+              "Kubernetes",
+              "LLM Evaluation",
+              "LLM Fine-tuning",
+              "MLOps",
+              "MLflow",
+              "PyTorch",
+              "Ray",
+              "TensorFlow",
+              "Transformers",
+              "Vector Databases",
+              "Weights & Biases"
+            ],
+            "suggested_learning": [
+              "Learn CI/CD practices and tools",
+              "Deep Learning fundamentals",
+              "Experiment Tracking with MLflow",
+              "FastAPI for building APIs",
+              "GCP basics for cloud deployment",
+              "Version control with Git",
+              "Container orchestration with Kubernetes",
+              "LLM Evaluation techniques",
+              "MLOps concepts and tools",
+              "PyTorch and TensorFlow for deep learning"
+            ],
+            "matched_skills": [
+              "Docker",
+              "Machine Learning",
+              "NLP",
+              "Python",
+              "RAG"
+            ]
+          },
+          {
+            "role": "NLP Engineer",
+            "missing_skills": [
+              "Evaluation Metrics",
+              "Hugging Face",
+              "Tokenization",
+              "Transformers",
+              "spaCy"
+            ],
+            "suggested_learning": [
+              "Understanding Evaluation Metrics for NLP",
+              "Using Hugging Face for NLP tasks",
+              "Tokenization techniques",
+              "Implementing Transformers in projects",
+              "spaCy for NLP applications"
+            ],
+            "matched_skills": [
+              "NLP",
+              "Python",
+              "RAG"
+            ]
+          },
+          {
+            "role": "Generative AI Engineer",
+            "missing_skills": [
+              "API Design",
+              "FastAPI",
+              "LLM Orchestration",
+              "LlamaIndex",
+              "Prompt Engineering",
+              "Vector Databases"
+            ],
+            "suggested_learning": [
+              "API Design principles",
+              "FastAPI for building APIs",
+              "LLM Orchestration techniques",
+              "Using LlamaIndex for AI projects",
+              "Prompt Engineering for LLMs",
+              "Vector Databases for AI applications"
+            ],
+            "matched_skills": [
+              "LangChain",
+              "Python"
+            ]
+          },
+          {
+            "role": "ML Engineer",
+            "missing_skills": [
+              "Airflow",
+              "CI/CD",
+              "FastAPI",
+              "Feature Engineering",
+              "Feature Store",
+              "Kubernetes",
+              "MLOps",
+              "Model Deployment",
+              "Model Serving",
+              "Monitoring",
+              "Prometheus",
+              "REST APIs",
+              "Redis",
+              "Scikit-learn",
+              "gRPC"
+            ],
+            "suggested_learning": [
+              "Airflow for workflow management",
+              "CI/CD practices for ML",
+              "FastAPI for API development",
+              "Feature Engineering techniques",
+              "Using Kubernetes for deployment",
+              "MLOps concepts and tools",
+              "Model Deployment strategies",
+              "Monitoring ML models with Prometheus"
+            ],
+            "matched_skills": [
+              "AWS",
+              "Docker",
+              "Machine Learning",
+              "Python"
+            ]
+          },
+          {
+            "role": "Data Scientist",
+            "missing_skills": [
+              "A/B Testing",
+              "Airflow",
+              "Bayesian Modeling",
+              "Causal Inference",
+              "Dashboarding",
+              "Data Visualization",
+              "Feature Engineering",
+              "SQL",
+              "Shiny",
+              "Spark",
+              "Statistics",
+              "Streamlit",
+              "Tableau",
+              "Time Series"
+            ],
+            "suggested_learning": [
+              "A/B Testing methodologies",
+              "Airflow for data pipelines",
+              "Bayesian Modeling techniques",
+              "Causal Inference concepts",
+              "Data Visualization tools like Tableau",
+              "SQL for data manipulation",
+              "Statistics for data analysis"
+            ],
+            "matched_skills": [
+              "Machine Learning",
+              "Python",
+              "R"
+            ]
+          }
+        ],
+        "roadmap": [
+          {
+            "days": "0-30",
+            "goals": [
+              "Familiarize with CI/CD and MLOps concepts",
+              "Complete a project using FastAPI",
+              "Learn basic Git commands"
+            ],
+            "projects": [
+              "Build a simple API using FastAPI",
+              "Create a CI/CD pipeline for a sample project"
+            ],
+            "tools": [
+              "Git",
+              "FastAPI",
+              "Docker"
+            ]
+          },
+          {
+            "days": "31-60",
+            "goals": [
+              "Deepen understanding of Deep Learning and TensorFlow",
+              "Start a project using Hugging Face",
+              "Learn about Kubernetes for deployment"
+            ],
+            "projects": [
+              "Implement a Deep Learning model using TensorFlow",
+              "Create an NLP application using Hugging Face"
+            ],
+            "tools": [
+              "TensorFlow",
+              "Hugging Face",
+              "Kubernetes"
+            ]
+          },
+          {
+            "days": "61-90",
+            "goals": [
+              "Work on MLOps practices and model deployment",
+              "Explore Vector Databases and their applications",
+              "Develop a portfolio project showcasing skills"
+            ],
+            "projects": [
+              "Deploy a machine learning model using MLOps tools",
+              "Create a project using a Vector Database"
+            ],
+            "tools": [
+              "MLflow",
+              "Redis",
+              "Docker"
+            ]
+          }
+        ],
+        "suggestions": [
+          "Build a portfolio showcasing your projects, especially the AI Career Copilot and Legal AI Assistant.",
+          "Enhance your LinkedIn profile with detailed project descriptions and skills.",
+          "Prepare for interviews by practicing common AI and ML interview questions.",
+          "Consider certifications in AWS or MLOps to strengthen your profile."
+        ],
+        "resume_impact_lines": [
+          "Developed a Legal AI Assistant using fine-tuned LLMs and RAG, enhancing legal research efficiency.",
+          "Created an AI Career Copilot that analyzes resumes and suggests career paths, demonstrating practical AI application.",
+          "Gained hands-on experience in Machine Learning and NLP through internship projects."
+        ],
+        "evaluation": {
+          "scoring_version": "weighted_v1",
+          "deterministic": true
+        }
+      }
+    }
+  ]
+}
